@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for BrixPhoto — on-device photo resize and PDF tools, supported by Google AdMob.">
+<title>Privacy Policy — BrixPhoto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #1068e0;
+    --blue-deep: #0b4fb3;
+    --blue-soft: #e8f1fc;
+    --ink: #12141a;
+    --muted: #5c6573;
+    --line: #e4e8ef;
+    --paper: #ffffff;
+    --wash: #f4f7fb;
+    --ok: #0f7a45;
+    --ok-bg: #e8f6ee;
+    --radius: 18px;
+    --shadow: 0 18px 50px rgba(16, 40, 90, 0.08);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #d7e7ff 0%, transparent 55%),
+      radial-gradient(900px 400px at 100% 0%, #eef3ff 0%, transparent 45%),
+      var(--wash);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.65;
+    font-size: 16.5px;
+  }
+
+  a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--blue-deep); }
+
+  .shell { max-width: 980px; margin: 0 auto; padding: 28px 20px 72px; }
+
+  /* Header */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+  }
+  .mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, var(--blue), var(--blue-deep));
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 24px rgba(16, 104, 224, 0.28);
+  }
+  .mark svg { display: block; }
+  .brand-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: -0.02em;
+  }
+  .pill {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--blue-deep);
+    background: var(--blue-soft);
+    border: 1px solid #c9ddf8;
+    padding: 7px 12px;
+    border-radius: 999px;
+  }
+
+  /* Hero */
+  .hero {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 36px 32px 30px;
+    box-shadow: var(--shadow);
+    margin-bottom: 22px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--blue), #5aa0ff 55%, #9bc4ff);
+  }
+  .eyebrow {
+    margin: 0 0 10px;
+    color: var(--blue);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    margin: 0 0 10px;
+    font-family: inherit;
+    font-weight: 800;
+    font-size: clamp(1.85rem, 4.2vw, 2.45rem);
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+    color: var(--ink);
+  }
+  .updated {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .lead {
+    margin: 0;
+    max-width: 62ch;
+    color: #2a3140;
+    font-size: 1.05rem;
+  }
+
+  /* Trust strip */
+  .trust {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 22px 0 0;
+  }
+  .trust-card {
+    background: var(--wash);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 14px 12px;
+  }
+  .trust-card strong {
+    display: block;
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+  }
+  .trust-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+
+  /* Layout */
+  .layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 22px;
+    align-items: start;
+  }
+  .toc {
+    position: sticky;
+    top: 18px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 14px;
+    box-shadow: 0 8px 24px rgba(16, 40, 90, 0.04);
+  }
+  .toc h2 {
+    margin: 0 0 10px;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .toc a {
+    display: block;
+    padding: 7px 8px;
+    border-radius: 8px;
+    color: #2d3544;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  .toc a:hover { background: var(--blue-soft); color: var(--blue-deep); }
+
+  .content {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 10px 28px 34px;
+    box-shadow: var(--shadow);
+  }
+  .content section {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .content section:last-child { border-bottom: 0; }
+  .content h2 {
+    margin: 0 0 12px;
+    font-size: 1.22rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+  .content p { margin: 0 0 12px; color: #2a3140; }
+  .content p:last-child { margin-bottom: 0; }
+  .content ul {
+    margin: 0 0 12px;
+    padding-left: 1.15rem;
+  }
+  .content li { margin-bottom: 8px; color: #2a3140; }
+  .content li:last-child { margin-bottom: 0; }
+
+  .summary {
+    background: linear-gradient(180deg, #f7faff, #eef5ff);
+    border: 1px solid #d5e5fb;
+    border-radius: 16px;
+    padding: 16px 16px 8px;
+    margin-bottom: 8px;
+  }
+  .summary li::marker { color: var(--blue); }
+
+  .note {
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--ok-bg);
+    border: 1px solid #c6ead5;
+    color: #145c36;
+    font-size: 0.95rem;
+  }
+
+  .contact-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--wash);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-top: 8px;
+  }
+  .contact-card a.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 11px 16px;
+    border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(16, 104, 224, 0.25);
+  }
+  .contact-card a.btn:hover { background: var(--blue-deep); color: #fff; }
+
+  footer {
+    margin-top: 22px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; display: none; }
+    .trust { grid-template-columns: 1fr; }
+    .hero, .content { padding-left: 20px; padding-right: 20px; }
+    .hero { padding-top: 28px; }
+  }
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <a class="brand" href="#top" id="top">
+        <span class="mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M7 4h3v2H8v2H6V6a2 2 0 0 1 1-2Zm7 0h3a2 2 0 0 1 2 2v2h-2V6h-2V4ZM6 14h2v2h2v2H7a2 2 0 0 1-1-2v-2Zm12 0v2a2 2 0 0 1-2 2h-2v-2h2v-2h2Z" fill="#fff"/>
+            <rect x="9" y="9" width="6" height="6" rx="1.2" stroke="#fff" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand-name">BrixPhoto</span>
+      </a>
+      <span class="pill">Legal · Privacy</span>
+    </div>
+
+    <header class="hero">
+      <p class="eyebrow">BrixPhoto legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 22 November 2026</p>
+      <p class="lead">
+        This Privacy Policy explains how <strong>BrixPhoto</strong> (“the app”) handles information when you use it on your device.
+        BrixPhoto is built so that photo and PDF work stays on your device. BrixPhoto is free and is supported by ads from
+        <strong>Google AdMob</strong>.
+      </p>
+
+      <div class="trust" aria-label="Privacy highlights">
+        <div class="trust-card">
+          <strong>On-device processing</strong>
+          <span>Resize, edit, and PDF work run on your phone.</span>
+        </div>
+        <div class="trust-card">
+          <strong>No photo uploads</strong>
+          <span>Your images are not sent to BrixPhoto servers.</span>
+        </div>
+        <div class="trust-card">
+          <strong>Ads by Google</strong>
+          <span>AdMob may use device data to show and measure ads.</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <a href="#summary">Short summary</a>
+        <a href="#consent">Consent</a>
+        <a href="#photos">Photos &amp; files</a>
+        <a href="#history">Saved files &amp; History</a>
+        <a href="#settings">Settings</a>
+        <a href="#ads">Advertising</a>
+        <a href="#permissions">Permissions</a>
+        <a href="#share">Share &amp; Open</a>
+        <a href="#children">Children</a>
+        <a href="#contact">Contact</a>
+        <a href="#changes">Changes</a>
+      </aside>
+
+      <article class="content">
+        <section id="summary">
+          <h2>Short summary</h2>
+          <div class="summary">
+            <ul>
+              <li>Image and PDF processing runs <strong>on your device</strong>.</li>
+              <li>BrixPhoto does <strong>not</strong> upload your photos, PDFs, or file names to BrixPhoto servers or to advertisers.</li>
+              <li>BrixPhoto does <strong>not</strong> create an account and does <strong>not</strong> collect a profile of personal information for BrixPhoto.</li>
+              <li>BrixPhoto shows ads using <strong>Google AdMob</strong>. Google may collect device information (such as the advertising ID, IP address, and app interactions with ads) to show, measure, and limit ads. See <a href="#ads">Advertising</a>.</li>
+              <li>BrixPhoto does <strong>not</strong> include analytics SDKs.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="consent">
+          <h2>Consent</h2>
+          <p>On first launch, BrixPhoto asks you to allow on-device processing of the photos and files you choose. You must tap <strong>Allow</strong> to use processing features. Tapping <strong>Don’t Allow</strong>, dismissing the prompt, or leaving without Allow is <strong>not</strong> consent.</p>
+          <p>You can open this Privacy Policy and the Terms of Use from the consent screen and from Settings.</p>
+        </section>
+
+        <section id="photos">
+          <h2>Photos and files you choose</h2>
+          <p>When you pick a photo (Gallery, Files, or Camera), BrixPhoto makes a temporary working copy in private app storage so it can resize, compress, crop, rotate, flip, convert, or create a PDF.</p>
+          <p>Processed image outputs are written <strong>without</strong> carrying over location and other EXIF metadata from the original (orientation may be applied before metadata is cleared).</p>
+          <p>Temporary working files older than about one day are removed when the app starts. You can also remove temporary files sooner with <strong>Clear cache</strong> in Settings.</p>
+        </section>
+
+        <section id="history">
+          <h2>Saved files and History</h2>
+          <p>When you save a result, BrixPhoto writes the file to a BrixPhoto folder on your device. Depending on your device and permissions, that may be Gallery, Downloads, or app storage.</p>
+          <p>History keeps a <strong>local</strong> list on the device (for example name, type, size, dimensions or page count, path, and date) so you can open, share, rename, or delete those files. History uses a local database on the device. History entries and saved files stay on the device until you delete them or uninstall the app.</p>
+        </section>
+
+        <section id="settings">
+          <h2>Settings and preferences</h2>
+          <p>App settings (such as theme and default resize options), your privacy consent choice, and a count of app launches (used to keep new users ad-light) are stored <strong>locally</strong> on the device (for example using on-device preferences). They are not uploaded to BrixPhoto.</p>
+        </section>
+
+        <section id="ads">
+          <h2>Advertising</h2>
+          <p>BrixPhoto uses the <strong>Google Mobile Ads SDK (AdMob)</strong> to show banner ads, occasional full-screen ads after you finish a task, and ads when you return to the app. Full-screen ads are not shown during your first session.</p>
+          <p>To serve ads, Google may collect and process:</p>
+          <ul>
+            <li>Device identifiers such as the <strong>advertising ID</strong> (Android) or IDFV (iOS)</li>
+            <li><strong>IP address</strong> and approximate location derived from it</li>
+            <li>Device and app information (model, OS version, language, app version)</li>
+            <li>Ad interactions (impressions, clicks) and diagnostics</li>
+          </ul>
+          <div class="note">
+            Your photos, PDFs, file names, and History are <strong>never</strong> given to Google or any advertiser.
+          </div>
+          <p style="margin-top:14px"><strong>Consent (EEA, UK, Switzerland and other regions where required):</strong> BrixPhoto uses Google’s consent message (User Messaging Platform) to ask for your choices about personalized ads. You can change them anytime in <strong>Settings → Ad privacy choices</strong> (shown where required).</p>
+          <p><strong>Your controls:</strong> You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Android: Settings → Privacy → Ads; iOS: Settings → Privacy &amp; Security → Tracking).</p>
+          <p>Learn how Google uses data:
+            <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use its services</a>
+            and the
+            <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google Privacy Policy</a>.
+          </p>
+        </section>
+
+        <section id="permissions">
+          <h2>Permissions</h2>
+          <ul>
+            <li><strong>Camera</strong> — only if you choose Take photo.</li>
+            <li><strong>Photos / files</strong> — only what you select through the system picker (Gallery or Files).</li>
+            <li><strong>Advertising ID</strong> (Android) — used by Google AdMob for ads, as described above.</li>
+          </ul>
+          <p>BrixPhoto does not request location, contacts, microphone, or unrestricted access to your entire photo library beyond what the system picker shares for the items you select.</p>
+        </section>
+
+        <section id="share">
+          <h2>Share and Open</h2>
+          <p>If you use Share or Open, the selected file is sent to the app or service you choose. That destination’s own privacy policy applies after you hand the file over.</p>
+        </section>
+
+        <section id="children">
+          <h2>Children’s privacy</h2>
+          <p>BrixPhoto is not directed at children under 13, and ads in BrixPhoto are not intended for children. Do not use the app to process content in a way that violates applicable children’s privacy laws.</p>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <p>Questions about this policy are welcome. Use the button below to reach support by email.</p>
+          <div class="contact-card">
+            <div>
+              <strong>Email support</strong><br>
+              <span class="updated" style="margin:0">We reply by email — your address stays private to that conversation.</span>
+            </div>
+            <a class="btn" href="mailto:kenilsheliya@gmail.com">Email us</a>
+          </div>
+        </section>
+
+        <section id="changes">
+          <h2>Changes</h2>
+          <p>We may update this Privacy Policy when the app’s practices change. The “Last updated” date at the top will change when we do. Continued use after an update means you accept the revised policy.</p>
+        </section>
+      </article>
+    </div>
+
+    <footer>
+      © BrixPhoto · On-device photo tools · Free with ads
+    </footer>
+  </div>
+</body>
+</html>
